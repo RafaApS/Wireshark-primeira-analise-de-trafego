@@ -46,13 +46,6 @@ A primeira etapa consistiu em selecionar a interface de rede ativa no Wireshark 
 | QUIC | Transporte rápido e seguro (com criptografia embutida) sobre UDP, usado principalmente pelo HTTP/3 |
 
 
-
-### Evidência 01 — Captura inicial
-
-<!-- INSERIR PRINT 01: tela do Wireshark mostrando os pacotes capturados e a coluna Protocol -->
-
-![Captura inicial do Wireshark](evidencias/captura-wireshark.png)
-
 ## 2. Análise de DNS (Domain Name System)
 
 Nesta etapa, foi aplicado o filtro `dns` para localizar consultas e respostas relacionadas à resolução de nomes de domínio.
@@ -80,7 +73,7 @@ Esse processo permite que os dispositivos localizem os servidores de destino e e
 
 <!-- INSERIR PRINT 02: filtro dns aplicado, mostrando a consulta e a resposta -->
 
-![Análise de pacotes DNS](evidencias/analise-dns.png)
+![Análise de pacotes DNS](evidencias/CapturaDNS.png)
 
 ## 3. Análise de TCP (Transmission Control Protocol)
 
@@ -113,7 +106,10 @@ Esse processo contribui para que os dados sejam transmitidos por uma conexão es
 
 <!-- INSERIR PRINT 03: filtro tcp aplicado, destacando os pacotes SYN, SYN-ACK e ACK -->
 
-![Análise do Three-Way Handshake](evidencias/analise-tcp.png)
+![Análise do Three-Way Handshake](evidencias/CapturaSyn.png)
+![Análise do Three-Way Handshake](evidencias/CapturaSyn_Ack.png)
+![Análise do Three-Way Handshake](evidencias/CapturaAck.png)
+
 
 ## 4. Análise de TLS (Transport Layer Security)
 
@@ -147,7 +143,7 @@ O TLS desempenha um papel fundamental na segurança das comunicações, oferecen
 
 <!-- INSERIR PRINT 04: filtro tls aplicado, mostrando o Client Hello e os detalhes do pacote -->
 
-![Análise de pacotes TLS](evidencias/analise-tls.png)
+![Análise de pacotes TLS](evidencias/CapturaTLS.png)
 
 ## 5. Filtros utilizados na investigação
 
